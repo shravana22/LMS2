@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "config": "^4.4.2",
+    "controllers": "^0.0.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "middleware": "^1.0.0",
+    "mongoose": "^9.7.4",
+    "routes": "^2.1.0"
+  }
+}
